@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Convert length measurements between metres, kilometres, centimetres, millimetres, miles, feet and inches."><meta name="theme-color" id="theme-color" content="#101b18">
+  <meta property="og:title" content="Length Converter | ToolNest"><meta property="og:description" content="Convert length measurements between metres, kilometres, centimetres, millimetres, miles, feet and inches."><meta property="og:type" content="website">
+  <title>Length Converter | ToolNest</title><link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="tool-page.js" defer></script>
+</head>
+<body class="tool-detail-page">
+  <header class="topbar"><a class="brand" href="index.html" aria-label="ToolNest home"><span class="brand-symbol"><span></span><span></span><span></span><span></span></span>toolnest<span class="brand-dot">.</span></a>
+    <nav class="topnav"><a href="index.html#tools">All tools</a><a href="index.html#about">About</a></nav>
+    <div class="header-actions"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">☼</button><a class="top-cta" href="index.html#tools">All tools <span>↗</span></a></div>
+  </header>
+  <main>
+    <section class="tool-detail-hero"><p class="eyebrow"><span class="live-dot"></span> TOOLNEST / EVERYDAY TOOLKIT</p><h1>Length <em>Converter</em></h1><p class="intro">Convert a measurement from one unit to another. Free to use, with no sign-up required.</p><a class="hero-link" href="index.html#tools">← Back to all tools</a></section>
+    <section class="tool-detail-wrap"><div class="workspace"><div class="workspace-top"><span><i class="live-dot"></i> TOOL WORKSPACE</span><span class="workspace-code">TN / LIVE</span></div>
+      <div class="panel active" id="unit" role="tabpanel">
+            <div class="panel-title"><div><p class="panel-kicker">CALCULATOR 03</p><h3>Length <em>converter</em></h3></div><span class="big-symbol">↔</span></div>
+            <p class="panel-help">Convert a measurement from one unit to another.</p>
+            <div class="form-line"><label for="unit-value">Enter a value</label><input id="unit-value" type="number" step="any" placeholder="e.g. 5"></div>
+            <div class="unit-fields">
+              <div class="form-line"><label for="from-unit">From</label><select id="from-unit"><option value="m">Metres</option><option value="km">Kilometres</option><option value="cm">Centimetres</option><option value="mm">Millimetres</option><option value="mi">Miles</option><option value="ft">Feet</option><option value="in">Inches</option></select></div>
+              <div class="swap-mark">→</div>
+              <div class="form-line"><label for="to-unit">To</label><select id="to-unit"><option value="km">Kilometres</option><option value="m">Metres</option><option value="cm">Centimetres</option><option value="mm">Millimetres</option><option value="mi">Miles</option><option value="ft">Feet</option><option value="in">Inches</option></select></div>
+            </div>
+            <button class="calculate" id="calculate-unit">Convert measurement <span>↗</span></button>
+            <div class="result-box"><span class="result-label">YOUR ANSWER</span><p id="unit-result" aria-live="polite">Your result will appear here.</p></div>
+          </div>
+      <div class="workspace-bottom"><span>✳ NO SIGN-UP REQUIRED</span><span>MADE FOR EVERYDAY USE</span></div></div>
+      <aside class="tool-detail-note"><p class="section-kicker">HOW IT WORKS</p><h2>Simple inputs.<br><em>Clear answers.</em></h2><p>Convert length measurements between metres, kilometres, centimetres, millimetres, miles, feet and inches.</p><a class="hero-link" href="index.html#tools">Explore more tools ↗</a></aside>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="index.html"><span class="brand-symbol"><span></span><span></span><span></span><span></span></span>toolnest<span class="brand-dot">.</span></a><span>© <span id="year"></span> TOOLNEST</span><span>BUILT FOR THE EVERYDAY <b>✳</b></span></footer>
+</body></html>
